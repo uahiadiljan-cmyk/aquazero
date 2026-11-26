@@ -67,10 +67,51 @@ th{background:#B01E2A;color:#fff;text-align:left;padding:11px 14px}td{padding:11
 .tw{overflow-x:auto}
 .chip{display:inline-block;padding:7px 14px;border-radius:99px;background:#FBE3E3;color:#8F1722;font-weight:700;font-size:13.5px;margin:4px 6px 0 0}
 .note{font-size:13.5px;color:#77777E;margin-top:14px}
+
+.pt{display:grid;grid-template-columns:1fr 1.2fr;gap:26px;margin-top:34px;align-items:start}
+.pt .left{position:sticky;top:80px}
+@media(max-width:900px){.pt{grid-template-columns:1fr}.pt .left{position:static}}
+.pchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pchip{font:inherit;font-size:14px;font-weight:700;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}
+.pchip.active{background:var(--g);color:#fff;border-color:transparent}
+.pchip:focus-visible{outline:3px solid #F0544F66}
+.hint{font-size:14px;color:var(--mut);margin-top:12px}
+.panel{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 10px 26px rgba(150,20,30,.08);scroll-margin-top:80px}
+.panel .hd{display:flex;gap:14px;align-items:center;margin-bottom:6px}
+.panel .cd{width:52px;height:52px;border-radius:14px;background:var(--g);color:#fff;font-weight:800;font-size:19px;display:flex;align-items:center;justify-content:center;flex:none}
+.panel h3{font-size:24px;line-height:1.15}
+.pill{display:inline-block;margin-top:5px;font-size:13px;font-weight:700;color:#9E1A26;background:#FBE3E3;border-radius:99px;padding:3px 12px}
+.panel .role{color:var(--mut);margin:10px 0 4px;font-size:16px}
+.panel .stats{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 6px}
+.panel .st{background:var(--soft);border:1.5px solid var(--line);border-radius:12px;padding:8px 14px}
+.panel .st b{display:block;font-size:17px;color:var(--red)}.panel .st span{font-size:12.5px;color:var(--mut)}
+.panel h4{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:20px 0 8px}
+.panel p,.panel li{font-size:15.5px;color:#34343A}
+.panel ul{list-style:none}.panel ul li{padding-left:18px;position:relative;margin-bottom:6px}
+.panel ul li:before{content:'';position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--g)}
+.panel ol{list-style:none;counter-reset:s}.panel ol li{counter-increment:s;padding-left:38px;position:relative;margin-bottom:8px;min-height:28px}
+.panel ol li:before{content:counter(s);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:var(--g);color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
+.panel .why{background:var(--soft);border-radius:14px;padding:14px 16px;margin-top:18px}
+.cbar{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:14px}.cbar .n{width:110px;flex:none}.cbar .b{height:14px;border-radius:7px;background:var(--g)}.cbar .v{font-weight:700}
+.flow{display:flex;align-items:stretch;gap:8px;margin-top:34px;flex-wrap:wrap}
+.flow .bx{flex:1;min-width:150px;border-radius:16px;padding:16px;border:1.5px solid var(--line);background:#fff;box-shadow:0 6px 16px rgba(150,20,30,.07)}
+.flow .bx b{display:block;font-size:19px;color:var(--red);margin-bottom:4px}.flow .bx span{font-size:14.5px;color:var(--mut)}
+.flow .bx.h{background:var(--g);border:none}.flow .bx.h b,.flow .bx.h span{color:#fff}
+.flow .ar{align-self:center;font-size:24px;color:var(--red);font-weight:800}
+@media(max-width:760px){.flow{flex-direction:column}.flow .ar{transform:rotate(90deg);align-self:center}}
+.fig svg.inside{min-width:0;max-width:520px;margin:0 auto}
+.card.pl{cursor:pointer;transition:transform .15s,box-shadow .15s}.card.pl:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(150,20,30,.14)}
 footer{background:#1E1E22;color:#cfcfd4;padding:40px 0;font-size:14px}footer b{color:#fff}
+
+.inside{width:100%;height:auto;display:block}
+.hot{cursor:pointer;outline:none}
+.hot .sh{transition:fill .15s,stroke .15s}
+.hot:hover .sh,.hot:focus-visible .sh{stroke:#C0262D;stroke-width:4}
+.hot.active .sh{stroke:#C0262D;stroke-width:5}
+.hot.active .sh[fill="#fff"],.hot:hover .sh[fill="#fff"]{fill:#FBE3E3}
 </style></head><body>
 <nav><div class="wrap"><div class="logo">Aqua<b>Zero</b></div>
-<ul><li><a href="#how">Қалай жұмыс істейді</a></li><li><a href="#product">Өнім</a></li><li><a href="#config">Конфигуратор</a></li><li><a href="#calc">Үнем</a></li><li><a href="#service">Сервис</a></li><li><a href="#circular">6R</a></li></ul></div></nav>
+<ul><li><a href="#how">Қалай жұмыс істейді</a></li><li><a href="#product">Өнім</a></li><li><a href="#parts">Детальдар</a></li><li><a href="#config">Конфигуратор</a></li><li><a href="#calc">Үнем</a></li><li><a href="#service">Сервис</a></li><li><a href="#circular">6R</a></li></ul></div></nav>
 
 <header class="hero"><div class="wrap">
 <span class="badge">Студенттік концептуалды жоба · GVC</span>
@@ -110,7 +151,7 @@ footer{background:#1E1E22;color:#cfcfd4;padding:40px 0;font-size:14px}footer b{c
 <div class="card"><h3>AquaZero Pro</h3><div class="price" style="color:var(--red)">B2B</div><p>Кір жуу орындары, қонақүйлер, жатақханалар</p>
 <ul class="l"><li>10 кг барабан, ультракүлгін зарарсыздандыру</li><li>Жылу рекуперациясы</li><li>ESG-есеп: су және CO₂ үнемі</li><li>Wash-as-a-Service: бір цикл үшін төлем</li></ul></div>
 </div>
-<h2 style="margin-top:56px;font-size:30px">Жеті модуль</h2>
+<h2 style="margin-top:56px;font-size:30px">Жеті модуль</h2><p class="lead" style="margin-top:6px">Модульді басып, ішкі құрылымын толығырақ оқуға болады.</p>
 <div class="grid g4">
 <div class="card"><h3>M1 Корпус, барабан</h3><p>6 немесе 10 кг</p></div>
 <div class="card"><h3>M2 Жетек</h3><p>BLDC мотор, инвертор</p></div>
@@ -122,6 +163,32 @@ footer{background:#1E1E22;color:#cfcfd4;padding:40px 0;font-size:14px}footer b{c
 <div class="card r"><div class="big">64</div><div class="lab">2 × 2 × 2 × 2 × 4 конфигурация</div></div>
 </div></div></section>
 
+
+<section id="parts"><div class="wrap">
+<div class="tag">Ішкі құрылым</div><h2>Машина ішіндегі детальдар</h2>
+<p class="lead">Жеті негізгі деталь: суретте немесе тізімде басып, оның түрін, материалын, қайдан келетінін және қалай жасалатынын оқы.</p>
+<div class="pt"><div class="left"><div class="fig" style="margin-top:0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 620" class="inside" role="img" aria-label="AquaZero ішкі құрылымы" font-family="inherit"><defs><linearGradient id="ig" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B1220"/><stop offset="1" stop-color="#EF5350"/></linearGradient><marker id="ia" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#C0262D"/></marker></defs><ellipse cx="280" cy="606" rx="215" ry="10" fill="#000" opacity=".08"/><g class="hot" data-part="m1" tabindex="0" role="button" aria-label="M1"><rect class="sh" x="40" y="20" width="480" height="570" rx="28" fill="#F6F6F7" stroke="#1E1E22" stroke-width="3"/><circle class="sh" cx="280" cy="300" r="150" fill="#E3E6EA" stroke="#1E1E22" stroke-width="5"/><circle cx="280" cy="300" r="122" fill="#F1F6F9" stroke="#8A97A3" stroke-width="3"/><path d="M200,262 a100,100 0 0 1 80,-60" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".85"/><path d="M190,330 q45,-24 90,0 t90,0" fill="none" stroke="#7FB3D5" stroke-width="5" opacity=".75"/><text x="280" y="300" font-size="16" font-weight="700" fill="#55606B" text-anchor="middle">барабан</text><text x="280" y="320" font-size="12" fill="#6F7B86" text-anchor="middle">болат корпус, AISI 304 барабан</text></g><path d="M199,513 C199,470 235,455 258,448" stroke="#C0262D" stroke-width="3" fill="none" marker-end="url(#ia)"/><path d="M335,448 C380,455 420,470 430,486" stroke="#C0262D" stroke-width="3" fill="none" marker-end="url(#ia)"/><path d="M430,578 V596 H110 V572" stroke="#C0262D" stroke-width="3" fill="none" stroke-dasharray="6 5"/><g class="hot" data-part="m7" tabindex="0" role="button" aria-label="M7"><rect class="sh" x="64" y="40" width="170" height="60" rx="10" fill="#fff" stroke="#1E1E22" stroke-width="2.5"/><rect x="76" y="54" width="62" height="32" rx="6" fill="#CFE4F2" stroke="#8A97A3"/><rect x="150" y="54" width="62" height="32" rx="6" fill="#E3E6EA" stroke="#8A97A3"/><text x="149" y="116" font-size="12" font-weight="700" fill="#444" text-anchor="middle">дозатор</text></g><g class="hot" data-part="m6" tabindex="0" role="button" aria-label="M6"><rect class="sh" x="300" y="40" width="190" height="60" rx="8" fill="#2F7D4F" stroke="#1E1E22" stroke-width="2.5"/><rect x="318" y="54" width="26" height="26" fill="#3A3A42" rx="2"/><rect x="354" y="58" width="18" height="18" fill="#3A3A42" rx="2"/><rect x="382" y="54" width="36" height="14" fill="#3A3A42" rx="2"/><rect x="382" y="72" width="36" height="8" fill="#3A3A42" rx="2"/><circle cx="450" cy="70" r="12" fill="#C9D6CF" stroke="#1E1E22"/><text x="395" y="116" font-size="12" font-weight="700" fill="#444" text-anchor="middle">басқару платасы</text></g><g class="hot" data-part="m5" tabindex="0" role="button" aria-label="M5"><circle class="sh" cx="280" cy="300" r="136" fill="none" stroke="#E7B9BC" stroke-width="12" opacity=".55"/><circle cx="416" cy="300" r="6" fill="#C0262D"/><circle cx="398" cy="368" r="6" fill="#C0262D"/><circle cx="348" cy="418" r="6" fill="#C0262D"/><circle cx="280" cy="436" r="6" fill="#C0262D"/><circle cx="212" cy="418" r="6" fill="#C0262D"/><circle cx="162" cy="368" r="6" fill="#C0262D"/><circle cx="144" cy="300" r="6" fill="#C0262D"/><circle cx="162" cy="232" r="6" fill="#C0262D"/><circle cx="212" cy="182" r="6" fill="#C0262D"/><circle cx="280" cy="164" r="6" fill="#C0262D"/><circle cx="348" cy="182" r="6" fill="#C0262D"/><circle cx="398" cy="232" r="6" fill="#C0262D"/></g><g class="hot" data-part="m2" tabindex="0" role="button" aria-label="M2"><rect class="sh" x="225" y="478" width="120" height="84" rx="14" fill="#fff" stroke="#1E1E22" stroke-width="2.5"/><circle cx="285" cy="520" r="26" fill="#E3E6EA" stroke="#1E1E22" stroke-width="2"/><circle cx="285" cy="520" r="9" fill="#1E1E22"/><text x="285" y="573" font-size="12" font-weight="700" fill="#444" text-anchor="middle">BLDC мотор</text></g><g class="hot" data-part="m3" tabindex="0" role="button" aria-label="M3"><rect class="sh" x="58" y="478" width="122" height="92" rx="12" fill="#fff" stroke="#1E1E22" stroke-width="2.5"/><rect x="60" y="518" width="118" height="50" rx="10" fill="#CFE4F2"/><text x="119" y="504" font-size="13" font-weight="700" fill="#1E1E22" text-anchor="middle">AquaLoop бак</text><circle cx="199" cy="530" r="17" fill="#fff" stroke="#1E1E22" stroke-width="2.5"/><text x="199" y="534" font-size="10" font-weight="700" fill="#444" text-anchor="middle">сорғы</text></g><g class="hot" data-part="m4" tabindex="0" role="button" aria-label="M4"><rect class="sh" x="380" y="480" width="124" height="90" rx="12" fill="#fff" stroke="#1E1E22" stroke-width="2.5"/><rect x="392" y="494" width="22" height="64" rx="3" fill="#E7B9BC"/><rect x="422" y="494" width="22" height="64" rx="3" fill="#D9777B"/><rect x="452" y="494" width="22" height="64" rx="3" fill="#B71F2B"/><text x="442" y="586" font-size="12" font-weight="700" fill="#444" text-anchor="middle">сүзгі картриджі</text></g><g class="bd"><circle cx="128" cy="300" r="16" fill="url(#ig)"/><text x="128" y="305" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">M1</text></g><g class="bd"><circle cx="66" cy="44" r="16" fill="url(#ig)"/><text x="66" y="49" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">M7</text></g><g class="bd"><circle cx="490" cy="40" r="16" fill="url(#ig)"/><text x="490" y="45" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">M6</text></g><g class="bd"><circle cx="280" cy="150" r="16" fill="url(#ig)"/><text x="280" y="155" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">M5</text></g><g class="bd"><circle cx="236" cy="484" r="16" fill="url(#ig)"/><text x="236" y="489" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">M2</text></g><g class="bd"><circle cx="62" cy="484" r="16" fill="url(#ig)"/><text x="62" y="489" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">M3</text></g><g class="bd"><circle cx="500" cy="486" r="16" fill="url(#ig)"/><text x="500" y="491" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">M4</text></g></svg></div>
+<div class="pchips" id="pchips"></div><p class="hint">Суреттегі детальды басыңыз. Қызыл жолақ — су жолы.</p></div>
+<div class="panel" id="panel" aria-live="polite"></div></div>
+<p class="note">Жеткізу көздері мен материалдар — жоспарлы бағыт; нақты жеткізушілер RFQ және пилот нәтижесінде таңдалады. Make / Buy шешімдері жұмыстағы Make or Buy матрицасына сәйкес.</p>
+</div></section>
+
+<section class="alt" id="supply"><div class="wrap">
+<div class="tag">Жеткізу тізбегі</div><h2>Детальдар қайдан келеді</h2>
+<p class="lead">Стандартты бөлшектер Азиядан келеді, ал өнімді ерекшелейтін бөліктер Алматыда жасалады.</p>
+<div class="flow"><div class="bx"><b>Азия</b><span>Плата (EMS), мотор, сорғы, клапан, сенсор, мембрана, болат парақ</span></div><div class="ar">→</div><div class="bx"><b>Қорғас</b><span>Шекара арқылы өту, консолидация</span></div><div class="ar">→</div><div class="bx h"><b>Алматы</b><span>Финалдық жинау, картридж жинау, бағдарлама, сынақ</span></div><div class="ar">→</div><div class="bx"><b>Клиент</b><span>Home және Pro; картридж жазылымы</span></div><div class="ar">→</div><div class="bx"><b>Қайту</b><span>Ескі машина мен картридж → Алматы хабы → 6R</span></div></div>
+<div class="grid g4">
+<div class="card r"><h3>Өзіміз (Make)</h3><p>Картридж қабаттарын жинау, финалдық жинау және сынақ, AquaLoop бағдарламасы, схема мен дизайн.</p></div>
+<div class="card"><h3>Келісімшарт</h3><p>Пластик бөлшектерді құю (пресс-қалып біздікі), басқару платасын EMS-те құрастыру.</p></div>
+<div class="card"><h3>Нарықтан (Buy)</h3><p>Мотор, сорғы, клапан, сенсор, болат парақ, бекіткіштер.</p></div>
+<div class="card"><h3>Серіктестік</h3><p>Ультрасүзгі мембранасы, ультрадыбыс генераторы; резервтік жеткізуші бар.</p></div></div>
+</div></section>
+
+<section id="assembly"><div class="wrap">
+<div class="tag">Өндіріс</div><h2>Алматыда финалдық жинау: 6 қадам</h2>
+<p class="lead">Модульдер қоймада дайын тұрады, тапсырыс келгенде жинау 1–2 күнде жасалады (Pull-өндіріс).</p>
+<div class="grid g3"><div class="card r"><div class="num" style="background:#fff;color:#B71F2B">1</div><h3>Кіріс бақылауы</h3><p>Қорғас арқылы келген модульдер мен мембрана партиясының сапасын тексеру</p></div><div class="card"><div class="num" style="">2</div><h3>Негізгі жинау</h3><p>Корпус, барабан және жетек (M1, M2)</p></div><div class="card"><div class="num" style="">3</div><h3>Су контуры</h3><p>Бак, сорғы, клапандар, шлангтар (M3) және картридж ұясы (M4)</p></div><div class="card"><div class="num" style="">4</div><h3>Электроника</h3><p>Плата, сенсорлар (M6), дозатор (M7); бағдарламаны жүктеу</p></div><div class="card r"><div class="num" style="background:#fff;color:#B71F2B">5</div><h3>Сынақ</h3><p>Герметикалық, қысым, жұмыс режимі, электр қауіпсіздігі (IEC 60335), су көлемін өлшеу</p></div><div class="card"><div class="num" style="">6</div><h3>Орау және жөнелту</h3><p>Сериялық нөмір, қосымшаға тіркеу, тапсырыс бойынша жөнелту</p></div></div>
+</div></section>
 <section class="alt" id="config"><div class="wrap">
 <div class="tag">Mass Customization</div><h2>Өз AquaZero-ңды жина</h2>
 <p class="lead">Конфигурация тапсырыс келгенде финалдық жинауда анықталады (Pull-өндіріс): модульдер қоймада дайын тұрады, жинау 1–2 күнде жасалады.</p>
@@ -174,6 +241,38 @@ footer{background:#1E1E22;color:#cfcfd4;padding:40px 0;font-size:14px}footer b{c
 
 <footer><div class="wrap"><b>AquaZero</b> — «Жаһандық жеткізу тізбегін басқару» пәні бойынша студенттік концептуалды жоба, 2026.<br>Бағалар, шығындар және көрсеткіштер — модельдік болжам. Бұл сайт нақты өнімді сатуға ұсынбайды.</div></footer>
 
+<script>
+var PARTS=[{"id": "m1", "code": "M1", "name": "Корпус және барабан", "cat": "Buy + келісімшарт", "make": "buy", "role": "Киімді ұстап, жууды жүзеге асырады; барлық басқа модульдер осыған бекітіледі.", "type": "Алдыңғы жүктемелі барабан, 6 кг (Home) немесе 10 кг (Pro); болат корпус, ауыстырылатын алдыңғы панель (4 түс).", "mats": ["Корпус: суық илектелген болат парақ, ұнтақты полиэфир бояуымен", "Барабан: тот баспайтын болат (AISI 304 типті)", "Панель мен бак бөлшектері: полипропилен (PP) және ABS", "Есік: шыны; тығыздағыш: EPDM резеңке"], "source": "Болат парақ пен штампталған панельдер — нарықтан (Қытай және аймақтық металл өңдеушілері, RFQ-да салыстырылады). Пластик бөлшектер — ұзақ мерзімді келісімшарт бойынша құю өндірушісінен; пресс-қалып біздікі.", "how": ["Болат парақты кесу және штамптау", "Бүгу және дәнекерлеу", "Ұнтақты бояу және кептіру", "Барабан: перфорация, қалыптау, дәнекерлеу", "Пластикті қалыпқа құю (injection molding)"], "why": "Ерекшелігі де, стратегиялық маңызы да төмен, сондықтан Buy. Бірақ дизайн мен пресс-қалып біздікі, жеткізушіні ауыстыруға болады. Болат үлесін азайту — CBAM тәуекелін төмендетеді.", "params": [["Сыйымдылық", "6 / 10 кг"], ["Түстер", "4"], ["Жөндеу", "модуль 15 мин"]]}, {"id": "m2", "code": "M2", "name": "BLDC мотор және инвертор", "cat": "Buy (нарық)", "make": "buy", "role": "Барабанды айналдырады; жылдамдық мата түріне қарай реттеледі.", "type": "Үшфазалы щеткасыз (BLDC) мотор және инвертор платасы. Шуы төмен, жұмсақ режимдерге бейімделген.", "mats": ["Статор: электротехникалық болат пластиналары және мыс сым", "Ротор: феррит немесе NdFeB магниттер", "Корпус: алюминий", "Инвертор: MOSFET/IGBT қуат кілттері, FR-4 плата"], "source": "Стандартты мотор нарықтан сатып алынады (Қытай, Оңтүстік-Шығыс Азия, Еуропа өндірушілері). Бірнеше жеткізуші болғандықтан баға бәсекесі жоғары.", "how": ["Пластинаны штамптау және пакетке жинау", "Мыс сыммен орау", "Магнитті орнату, роторды теңгерімдеу", "Инвертор платасын SMT-құрастыру және сынау"], "why": "Мотор стандартты, қорғайтын ноу-хау жоқ, сондықтан нарықтан аламыз. Біздің үлесіміз — жуу режимдерін басқару алгоритмі.", "params": [["Жетек", "BLDC + инвертор"], ["Артықшылық", "аз шу, реттеу"]]}, {"id": "m3", "code": "M3", "name": "AquaLoop бак, сорғы, клапандар", "cat": "Контур — Make (дизайн), бөлшек — Buy", "make": "mix", "role": "Суды жинап, қайта береді немесе кәрізге бағыттайды; су айналымының өзегі.", "type": "Буферлік бак, төменгі кернеулі сорғы және үш жолды клапандар («қайта қолдану» немесе «төгу»).", "mats": ["Бак: тағамдық сыныпты полипропилен (PP)", "Сорғы: тұрақты токты центрифугалы, жұмыс дөңгелегі PPS/PP", "Клапан: PA/PP корпус, электромагнитті катушка", "Шлангтар: силикон немесе EPDM; деңгей — қысым сенсоры"], "source": "Бак — келісімшарттағы құю өндірушісінен (пресс-қалып біздікі). Сорғы мен клапандар — нарықтан (Азия, Еуропа). Су контурының архитектурасы — біздікі.", "how": ["Бакты қалыпқа құю", "Екі жартыны дәнекерлеу (ультрадыбыс немесе жылу)", "Герметикалық және қысым сынағы", "Алматыда модуль ретінде жинау"], "why": "Контур архитектурасы мен басқару логикасы — өнімнің ерекшелігі (Make), ал бөлшектері стандартты (Buy).", "params": [["Су", "≤ 22 л/цикл"], ["Бак көлемі", "пилотта нақтыланады"]]}, {"id": "m4", "code": "M4", "name": "Сүзгі картриджі", "cat": "Make (2-жылдан), мембрана — серіктестік", "make": "make", "role": "Микроталшық пен кірді ұстап, суды қайта қолдануға дайындайды; жазылымның негізі.", "type": "Ауыстырылатын 3 сатылы картридж: тор, микроталшық сүзгісі, ультрасүзгі мембранасы. Аспапсыз бір қозғалыспен (click-in) ауыстырылады.", "mats": ["1-саты: тот баспайтын болат немесе нейлон тор", "2-саты: плисселенген полиэстер/PP нетоқыма (≈ 50 мкм мақсаты)", "3-саты: қуыс талшықты PES/PVDF ультрасүзгі мембранасы", "Корпус: полипропилен, 10 рет қайта толтырылады"], "source": "Мембрана — стратегиялық серіктестіктен (резервтік жеткізушімен). Корпус — 1-жылы сатып алынады. Сүзгі қабаттарын Алматыда өзіміз жинаймыз.", "how": ["Корпусты қалыпқа құю (1-жылы сатып аламыз)", "Қабаттарды кесу және плиссе қыру", "Қабаттарды корпусқа орналастыру", "Ағын мен қысымды сынау", "Таңбалау, қаптау; қайтарылғанын тазалап толтыру"], "why": "Қабаттар құрамы — коммерциялық құпия ноу-хау әрі қайталанатын табыс көзі. Жылына 50 000 данадан асқанда Make арзанырақ (Q* = 50 000).", "params": [["Ауыстыру", "жылына 6"], ["Шығын", "$3,20/дана"], ["Жазылым", "$5/ай"]], "cost": [["Мембрана", 1.4], ["Корпус", 0.6], ["Сүзгі қабаты", 0.7], ["Еңбек, энергия", 0.5]]}, {"id": "m5", "code": "M5", "name": "Ультрадыбыстық модуль", "cat": "Серіктестік (опция)", "make": "partner", "role": "Күрделі дақтарды алдын ала өңдеуге көмектеседі; негізгі жуу әдісі емес.", "type": "Пьезоэлектрлік түрлендіргіш пен генератор платасы. Опция: бар немесе жоқ.", "mats": ["Түрлендіргіш: пьезокерамика (PZT) элементі", "Резонатор пластина: алюминий немесе болат", "Генератор: FR-4 плата, 20–40 кГц диапазоны"], "source": "Генератор мен түрлендіргіш — стратегиялық серіктестіктен (Азия, Еуропа). Тиімділікті университетпен бірлескен R&D келісімі арқылы тексереміз.", "how": ["Түрлендіргішті бак/барабан қабырғасына бекіту", "Генератор платасын жинау", "Жиілік пен қуатты сынау"], "why": "Шешім опция ретінде ұсынылады, сондықтан өнімнің негізгі талабына кірмейді; ғылыми тұрғыдан дәлелді тұжырым.", "params": [["Түрі", "опция"], ["Жиілік", "20–40 кГц"]]}, {"id": "m6", "code": "M6", "name": "Басқару платасы және сенсорлар", "cat": "Плата — келісімшарт (EMS), бағдарлама — Make", "make": "mix", "role": "Сенсор деректері бойынша суды қайта қолдану немесе төгу шешімін қабылдайды; қосымшамен байланысады.", "type": "Негізгі басқару платасы (микроконтроллер, Wi-Fi/BLE) және сенсорлар. Pro нұсқасында төлем терминалы.", "mats": ["Плата: көпқабатты FR-4, микроконтроллер", "Салмақ: жүктеме сенсоры немесе мотор тогы бойынша", "Лайлылық: ИК жарық диоды және фотодиод", "Ағын (Холл турбина), температура (NTC), деңгей (қысым)"], "source": "Плата — келісімшарттағы EMS өндірушісінде (Қытай электроника кластері); схема біздікі. Сенсорлар — стандартты, нарықтан. AquaLoop бағдарламасы — біздікі (Make).", "how": ["Схема мен бағдарламаны Алматыда жобалау", "EMS-те SMT құрастыру", "Плата сынағы (ICT, функционалдық)", "Финалдық жинауда бағдарламаны жүктеу", "OTA арқылы жаңарту"], "why": "Алгоритм — негізгі зияткерлік меншік, сыртқа берілмейді. Платаны құрастыру — EMS масштабы біздікінен үлкен болғандықтан сыртта.", "params": [["Байланыс", "Wi-Fi/BLE"], ["Жаңарту", "OTA"], ["Сенсор", "5 түрлі"]]}, {"id": "m7", "code": "M7", "name": "Жуғыш зат дозаторы", "cat": "Buy + Make (алгоритм)", "make": "mix", "role": "Жуғыш затты салмақ пен ластануға қарай автоматты береді; артық шаюды болдырмайды.", "type": "Бір немесе екі ауыстырылатын камерасы бар автоматты дозатор.", "mats": ["Камера: полипропилен (PP)", "Микросорғы: перистальтикалық немесе диафрагмалы", "Клапан және силикон шланг"], "source": "Микросорғы мен клапан — нарықтан. Камера — келісімшарттағы құю өндірушісінен. Доза алгоритмі біздікі.", "how": ["Камераны қалыпқа құю", "Микросорғы мен шлангты жинау", "Дозаны калибрлеу (мл/импульс)", "Дәлдік сынағы"], "why": "Дозалау дәлдігі жуғыш затты 20–30% азайтуға мүмкіндік береді (мақсат, пилотта тексеріледі).", "params": [["Камера", "1 немесе 2"], ["Мақсат", "жуғыш зат −20–30%"]]}];
+(function(){
+ var panel=document.getElementById('panel'),chips=document.getElementById('pchips');
+ function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+ function sec(title){panel.appendChild(el('h4',null,title))}
+ function show(id,scroll){
+  var p=PARTS.filter(function(q){return q.id===id})[0];if(!p)return;
+  document.querySelectorAll('.hot').forEach(function(g){g.classList.toggle('active',g.getAttribute('data-part')===id)});
+  document.querySelectorAll('.pchip').forEach(function(c){c.classList.toggle('active',c.getAttribute('data-part')===id)});
+  panel.innerHTML='';
+  var hd=el('div','hd');hd.appendChild(el('div','cd',p.code));var t=el('div');t.appendChild(el('h3',null,p.name));t.appendChild(el('span','pill',p.cat));hd.appendChild(t);panel.appendChild(hd);
+  panel.appendChild(el('p','role',p.role));
+  var st=el('div','stats');p.params.forEach(function(x){var d=el('div','st');d.appendChild(el('b',null,x[1]));d.appendChild(el('span',null,x[0]));st.appendChild(d)});panel.appendChild(st);
+  sec('Түрі');panel.appendChild(el('p',null,p.type));
+  sec('Материал');var ul=el('ul');p.mats.forEach(function(m){ul.appendChild(el('li',null,m))});panel.appendChild(ul);
+  sec('Қайдан келеді');panel.appendChild(el('p',null,p.source));
+  sec('Қалай жасалады');var ol=el('ol');p.how.forEach(function(m){ol.appendChild(el('li',null,m))});panel.appendChild(ol);
+  if(p.cost){sec('Бір картридждің шығыны (Make): $3,20');p.cost.forEach(function(c){var r=el('div','cbar');r.appendChild(el('div','n',c[0]));var b=el('div','b');b.style.width=(c[1]/1.4*55)+'%';r.appendChild(b);r.appendChild(el('div','v','$'+c[1].toFixed(2).replace('.',',')));panel.appendChild(r)})}
+  var w=el('div','why');w.appendChild(el('b',null,'Неге осылай? '));w.appendChild(document.createTextNode(p.why));panel.appendChild(w);
+  if(scroll&&window.innerWidth<900){panel.scrollIntoView({behavior:'smooth',block:'start'})}
+ }
+ PARTS.forEach(function(p){var b=el('button','pchip',p.code+' '+p.name);b.type='button';b.setAttribute('data-part',p.id);b.addEventListener('click',function(){show(p.id,true)});chips.appendChild(b)});
+ document.querySelectorAll('.hot').forEach(function(g){var id=g.getAttribute('data-part');
+  g.addEventListener('click',function(){show(id,true)});
+  g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();show(id,true)}})});
+ document.querySelectorAll('#product .card h3').forEach(function(h){var m=/^(M\d)/.exec(h.textContent);if(!m)return;var c=h.parentNode;c.classList.add('pl');c.setAttribute('role','button');c.setAttribute('tabindex','0');
+  var go=function(){show(m[1].toLowerCase(),false);document.getElementById('parts').scrollIntoView({behavior:'smooth'})};
+  c.addEventListener('click',go);c.addEventListener('keydown',function(e){if(e.key==='Enter'){go()}})});
+ show('m4',false);
+})();
+</script>
 <script>
 (function(){
 function v(n){var e=document.querySelector('input[name='+n+']:checked');return e}
